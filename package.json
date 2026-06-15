@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://Prabhas0x0.github.io/eventschedule/",
+  "homepage": "https://Prabhas0x0.github.io/EventSchedule/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
